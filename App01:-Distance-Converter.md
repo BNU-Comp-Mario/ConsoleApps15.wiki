@@ -36,7 +36,12 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 ## Console Testing: Screen Shots (16 Marks)
 ![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
 ## Unit Testing (24 Marks)
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
+![Unit Testing](https://https://github.com/BNU-Comp-Mario/ConsoleApps15/images/unitest01.jpg)
+![Unit Testing](https://https://github.com/BNU-Comp-Mario/ConsoleApps15/images/unitest02.jpg)
+![Unit Testing](https://https://github.com/BNU-Comp-Mario/ConsoleApps15/images/unitest03.jpg)
+![Unit Testing](https://https://github.com/BNU-Comp-Mario/ConsoleApps15/images/unitest04.jpg)
+![Unit Testing](https://https://github.com/BNU-Comp-Mario/ConsoleApps15/images/unitest05.jpg)
+![Unit Testing](https://https://github.com/BNU-Comp-Mario/ConsoleApps15/images/unitest06.jpg)
 
 *This screen shot needs replacing by the students own unit testing*
 ## Web App Screen Shots (16 Marks)
@@ -67,6 +72,6 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 ## Evaluation (20 Marks)
 1. Show the formula for each conversion.
 2. Implement an history from the last conversions.
-3. Improvement, Extension or limitation
+3. Ask the user if he wants to keep converting after the first result.
 4. Improvement, Extension or limitation
 5. Improvement, Extension or limitation
