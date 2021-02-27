@@ -34,14 +34,15 @@ The Application should:
 This diagram was created in Visual Studio, but it is a feature that must be added during installation (Visual Studio Page).  The relationships (associations) must be added using the toolbox.  In doing that it adds more code to your classes.  Visual Paradigm is better.
 
 ## Console Testing: Screen Shots (16 Marks)
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
+![Screen Shot](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/unitest01.PNG)
+![Screen Shot](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/unitest02.PNG)
+![Screen Shot](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/unitest03.PNG)
+![Screen Shot](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/unitest04.PNG)
+![Screen Shot](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/unitest05.PNG)
+![Screen Shot](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/unitest06.PNG)
 ## Unit Testing (24 Marks)
-![Unit Testing](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/unitest01.PNG)
-![Unit Testing](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/unitest02.PNG)
-![Unit Testing](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/unitest03.PNG)
-![Unit Testing](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/unitest04.PNG)
-![Unit Testing](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/unitest05.PNG)
-![Unit Testing](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/unitest06.PNG)
+![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/raw/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
+
 
 ## Web App Screen Shots (16 Marks)
 *A screen shot of the Web App version of the distance converter should be placed here*
