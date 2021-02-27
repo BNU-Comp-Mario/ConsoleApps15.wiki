@@ -43,7 +43,6 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 ![Unit Testing](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/unitest05.PNG)
 ![Unit Testing](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/unitest06.PNG)
 
-*This screen shot needs replacing by the students own unit testing*
 ## Web App Screen Shots (16 Marks)
 *A screen shot of the Web App version of the distance converter should be placed here*
 ## Testing: Black Box (30 Marks)
