@@ -30,8 +30,7 @@ The Application should:
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
 ## Design: UML Class Diagram (10 Marks)
 *The student should add a Class diagram of the completed App01 here*
-![App01 Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20VS%20Class%20Diagram.jpg)
-This diagram was created in Visual Studio, but it is a feature that must be added during installation (Visual Studio Page).  The relationships (associations) must be added using the toolbox.  In doing that it adds more code to your classes.  Visual Paradigm is better.
+![App01 Class Diagram](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/classdiagram.PNG)
 
 ## Console Testing: Screen Shots (16 Marks)
 ![Screen Shot](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/unitest01.PNG)
