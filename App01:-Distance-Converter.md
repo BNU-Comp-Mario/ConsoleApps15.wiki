@@ -36,12 +36,12 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 ## Console Testing: Screen Shots (16 Marks)
 ![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
 ## Unit Testing (24 Marks)
-![Unit Testing](https://github.com/BNU-Comp-Mario/ConsoleApps15/tree/master/img/unitest01.jpg)
-![Unit Testing](https://github.com/BNU-Comp-Mario/ConsoleApps15/tree/master/img/unitest02.jpg)
-![Unit Testing](https://github.com/BNU-Comp-Mario/ConsoleApps15/tree/master/img/unitest03.jpg)
-![Unit Testing](https://github.com/BNU-Comp-Mario/ConsoleApps15/tree/master/img/unitest04.jpg)
-![Unit Testing](https://github.com/BNU-Comp-Mario/ConsoleApps15/tree/master/img/unitest05.jpg)
-![Unit Testing](https://github.com/BNU-Comp-Mario/ConsoleApps15/tree/master/img/unitest06.jpg)
+![Unit Testing](https://github.com/BNU-Comp-Mario/ConsoleApps15/tree/master/img/unitest01.png)
+![Unit Testing](https://github.com/BNU-Comp-Mario/ConsoleApps15/tree/master/img/unitest02.png)
+![Unit Testing](https://github.com/BNU-Comp-Mario/ConsoleApps15/tree/master/img/unitest03.png)
+![Unit Testing](https://github.com/BNU-Comp-Mario/ConsoleApps15/tree/master/img/unitest04.png)
+![Unit Testing](https://github.com/BNU-Comp-Mario/ConsoleApps15/tree/master/img/unitest05.png)
+![Unit Testing](https://github.com/BNU-Comp-Mario/ConsoleApps15/tree/master/img/unitest06.png)
 
 *This screen shot needs replacing by the students own unit testing*
 ## Web App Screen Shots (16 Marks)
