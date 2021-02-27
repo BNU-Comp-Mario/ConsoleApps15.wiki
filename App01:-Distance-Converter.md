@@ -29,7 +29,6 @@ The Application should:
 ### Stage 3
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
 ## Design: UML Class Diagram (10 Marks)
-*The student should add a Class diagram of the completed App01 here*
 ![App01 Class Diagram](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/classdiagram.PNG)
 
 ## Console Testing: Screen Shots (16 Marks)
