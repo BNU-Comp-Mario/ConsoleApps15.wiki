@@ -23,13 +23,13 @@ The first version of this application will allow a tutor to enter a single mark 
 | 0-39 | F | Fail |
 ## Design
 ### UML: Use Case Diagram (12 Marks)
-![UseCageDiagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/usecasediagramapp03.jpg)
+![UseCageDiagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/usecasediagramapp03.png)
 ### UML: Class Diagram (16 Marks)
-![ClassDiagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/classdiagramapp03.jpg)
+![ClassDiagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/classdiagramapp03.png)
 ## Testing
 ### Example Screen Shots (36 Marks)
-![Testing1](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/app03testing01.jpg)
-![Testing2](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/app03testing02.jpg)
+![Testing1](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/app03testing01.png)
+![Testing2](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/app03testing02.png)
 ### Results of Unit Testing (44 Marks)
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation (20 Marks)
