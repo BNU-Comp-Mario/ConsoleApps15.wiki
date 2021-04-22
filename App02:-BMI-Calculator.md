@@ -53,34 +53,33 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests (48 Marks)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Metric Units Testing | 45.5kg & 1.52m | Normal | | |
-| 02 | Metric Units Testing | 55kg & 1.90m | Underweight | | |
-| 03 | Metric Units Testing | 80kg & 1.70m| Overweight | | |
-| 04 | Metric Units Testing | 86.4kg & 1.62m | You are Obese Class 1 | | |
-| 05 | Metric Units Testing | | You are Obese Class 2 | | |
-| 06 | Metric Units Testing | | | | |
-| 07 | Metric Units Testing | | | | |
-| 08 | Metric Units Testing | | | | |
-| 09 | Metric Units Testing | | | | |
-| 10 | Metric Units Testing | | | | |
-| 11 | Metric Units Testing | | | | |
-| 12 | Metric Units Testing | | | | |
-| 13 | Metric Units Testing | | | | |
-| 14 | Metric Units Testing | | | | |
-| 15 | Metric Units Testing | | | | |
-| 16 | Metric Units Testing | | | | |
-| 17 | Metric Units Testing | | | | |
-| 18 | Metric Units Testing | | | | |
-| 19 | Metric Units Testing | | | | |
-| 20 | Metric Units Testing | | | | |
-| 21 | Metric Units Testing | | | | |
-| 22 | Metric Units Testing | | | | |
-| 22 | Metric Units Testing | | | | |
-| 23 | Metric Units Testing | | | | |
-| 24 | Metric Units Testing | | | | |
-| 25 | Imperial Units Testing | asd |
+| 01 | Metric Units Testing | 45.5kg & 1.52m | BMI 19 Normal | Your BMI is 19. You are Normal! | Expected Result |
+| 02 | Metric BMI Testing | 55kg & 1.90m | BMI 15 Underweight | Your BMI is 15. You are Underweight! | Expected Result |
+| 03 | Metric BMI Testing | 80kg & 1.70m| BMI 27 Overweight | Your BMI is 27. You are Overweight! | Expected Result |
+| 04 | Metric BMI Testing | 86.4kg & 1.62m | BMI 32 Obese Class 1 | Your BMI is 32. You are Obese Class I | Expected Result |
+| 05 | Metric BMI Testing | 86kg & 1.52m | BMI 37 Obese Class 2 | Your BMI is 37. You are Obese Class II | Expected Result |
+| 06 | Metric BMI Testing | 98kg & 1.52m | BMI 42 Obese Class 3 | Your BMI is 42. You are Obese Class III | Expected Result |
+| 07 | Misspelt Metric Unit Choice | mtric | Error | Error: Invalid Unit Choice | Error Displayed as Expected |
+| 08 | Misspelt Imperial Unit Choice | imperl | Error | Error: Invalid Unit Choice | Error Displayed as Expected |
+| 09 | Try To Input a Different Unit Choice | qwerty | Error | Error: Invalid Unit Choice | Error Displayed as Expected |
+| 10 | Metric BMI Testing | BMI 29 Overweight | 68.2kg & 1.52m | Your BMI is 29. You are Overweight! | Expected Result |
+| 11 | Metric BMI Testing | BMI 28 Overweight | 68.2kg & 1.54m | Your BMI is 28. You are Overweight! | Expected Result |
+| 12 | Metric BMI Testing | BMI 27 Overweight | 68.2kg & 1.57m | Your BMI is 27. You are Overweight! | Expected Result |
+| 13 | Metric BMI Testing | BMI 26 Overweight | 68.2kg & 1.60m | Your BMI is 26. You are Overweight! | Expected Result |
+| 14 | Metric BMI Testing | BMI 25 Overweight | 68.2kg & 1.62m | Your BMI is 25. You are Overweight! | Expected Result |
+| 15 | Metric BMI Testing | BMI 24 Normal | 68.2kg & 1.65m | Error: Invalid Data | Error |
+| 16 | Metric BMI Testing | BMI 23 Normal | 68.2kg & 1.67m | Your BMI is 24. You are Normal! | Expected Result |
+| 17 | Metric BMI Testing | BMI 22 Normal | 68.2kg & 1.70m | Your BMI is 23. You are Normal! | Expected Result |
+| 18 | Metric BMI Testing | BMI 21 Normal | 68.2kg & 1.72m | Your BMI is 22. You are Normal! | Expected Result |
+| 19 | Metric BMI Testing | BMI 20 Normal | 68.2kg & 1.75m | Your BMI is 21. You are Normal! | Expected Result |
+| 20 | Metric BMI Testing | BMI 19 Normal | 68.2kg & 1.77m | Your BMI is 20. You are Normal! | Expected Result |
+| 21 | Metric BMI Testing | BMI 18 Normal | 68.2kg & 1.80m | Your BMI is 19. You are Normal! | Expected Result |
+| 22 | Metric BMI Testing | BMI 17 Normal | 68.2kg & 1.83m | Your BMI is 18. You are Normal! | Expected Result |
+| 22 | Metric BMI Testing | BMI 40 Obese Class 3 | 93kg & 1.52m | Your BMI is 40. You are Obese Class III | Expected Result |
+| 23 | Metric BMI Testing | BMI 39 Obese Class 2 | 90kg & 1.54m | Your BMI is 37. You are Obese Class II | Expected Result |
+| 24 | Metric BMI Testing | BMI 31 Obese Class 1 | 75kg & 1.54m | | Expected Result |
+| 25 | Imperial Units Testing | imperialBmiResult = (Pounds * 703) / (Inches*Inches); // I tried this formula with many different syntaxes and none worked properly so all the final values are wrong |
 ## Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
 2. Improvement, Extension or limitation
 3. Improvement, Extension or limitation
