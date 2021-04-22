@@ -30,7 +30,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### UML Activity Diagram
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02_ActivityDiagram.jpg)
 ### UML Class Diagram (10 Marks)
-*The student should add a full class diagram here*
+![Class Diagram](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/classdiagramapp02.PNG)
 ## Testing
 ### Console Screen Shots (12 Marks)
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*
@@ -40,7 +40,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 4. Displaying a message to BAME groups    
 
 *Please replace these examples*    
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
+![Testing01](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/app02testing01.PNG)
+![Testing02](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/app02testing02.PNG)   
 ### Web Screen Shots (12 Marks)
 *Please replace these examples*    
 
@@ -80,8 +81,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 24 | Metric BMI Testing | BMI 31 Obese Class 1 | 75kg & 1.54m | | Expected Result |
 | 25 | Imperial Units Testing | imperialBmiResult = (Pounds * 703) / (Inches*Inches); // I tried this formula with many different syntaxes and none worked properly so all the final values are wrong |
 ## Evaluation (20 Marks)
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Add one history page with the last calculations.
+2. Show global population statistics. 
+3. Show BAME warning on a separate page instead of every calculation.
+4. Adding the option to share you're BMI calculation with other users.
+5. Save the best and worst BMI calculation on the device.
