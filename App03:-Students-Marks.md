@@ -23,7 +23,7 @@ The first version of this application will allow a tutor to enter a single mark 
 | 0-39 | F | Fail |
 ## Design
 ### UML: Use Case Diagram (12 Marks)
-![UseCageDiagram](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/usecasediagram.PNG)
+![UseCaseDiagram](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/usecasediagram.PNG)
 ### UML: Class Diagram (16 Marks)
 ![ClassDiagram](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/classdiagram.PNG)
 ## Testing
