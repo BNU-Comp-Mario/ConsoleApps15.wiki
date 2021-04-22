@@ -33,13 +33,11 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![Class Diagram](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/classdiagramapp02.PNG)
 ## Testing
 ### Console Screen Shots (12 Marks)
-*The student should add one or more example screen shot(s) here which shows the application from start to finish*
 1. Starting the Application
 2. Inputting values
 3. Outputting results
 4. Displaying a message to BAME groups    
-
-*Please replace these examples*    
+ 
 ![Testing01](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/app02testing01.PNG)
 ![Testing02](https://github.com/BNU-Comp-Mario/ConsoleApps15/blob/master/img/app02testing02.PNG)   
 ### Web Screen Shots (12 Marks)
